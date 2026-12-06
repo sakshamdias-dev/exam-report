@@ -1,0 +1,6 @@
+{
+  "name": "Examination Centre",
+  "description": "Institutional online examination, live WebRTC proctoring, real-time invigilator doubts chat, and interactive PDF evaluation platform.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
